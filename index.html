@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ô Mưa Phùn - Đồ đi mưa cho sinh viên</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;700&family=Quicksand:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">Ô Mưa Phùn</a>
+
+    <nav class="main-nav">
+      <ul>
+        <li><a href="#cua-hang">Cửa hàng</a></li>
+        <li><a href="#o-gap">Ô gấp</a></li>
+        <li><a href="#ao-mua">Áo mưa</a></li>
+        <li><a href="#lien-he">Liên hệ</a></li>
+      </ul>
+    </nav>
+
+    <div class="shop-tools">
+      <!-- Dùng GET vì tìm kiếm là thao tác đọc dữ liệu, cho phép chia sẻ/lưu URL có ?tu_khoa=... và tải lại trang an toàn; POST dùng cho thao tác làm thay đổi dữ liệu hoặc gửi thông tin nhạy cảm. -->
+      <form class="search-form" action="/tim-kiem" method="get">
+        <label for="tu-khoa">Tìm</label>
+        <input
+          type="text"
+          id="tu-khoa"
+          name="tu_khoa"
+          placeholder="Ô gấp, áo mưa"
+          required
+        >
+        <button type="submit">Tìm</button>
+      </form>
+
+      <a class="cart-link" href="#gio-hang">Giỏ hàng</a>
+    </div>
+  </header>
+
+  <main>
+    <h1>Đồ đi mưa cho sinh viên, giao tới ký túc xá</h1>
+
+    <section class="products" id="cua-hang">
+      <h2>Cửa hàng</h2>
+      <div class="product-grid">
+        <article class="product-card" id="o-gap">
+          <img src="images/o-gap-may-xam.png" alt="Ô gấp Mây Xám" width="480" height="360">
+          <h3 class="product-name">Ô gấp Mây Xám</h3>
+          <p class="product-desc">Nhẹ, bỏ vừa balo đi học.</p>
+          <p class="product-price">129.000 đồng</p>
+        </article>
+
+        <article class="product-card">
+          <img src="images/o-can-dai-la-chuoi.png" alt="Ô cán dài Lá Chuối" width="480" height="360">
+          <h3 class="product-name">Ô cán dài Lá Chuối</h3>
+          <p class="product-desc">Tán rộng che mưa lớn.</p>
+          <p class="product-price">149.000 đồng</p>
+        </article>
+
+        <article class="product-card">
+          <img src="images/o-mini-bo-tui.png" alt="Ô mini bỏ túi" width="480" height="360">
+          <h3 class="product-name">Ô mini bỏ túi</h3>
+          <p class="product-desc">Gọn nhẹ cho ngăn phụ túi xách.</p>
+          <p class="product-price">115.000 đồng</p>
+        </article>
+
+        <article class="product-card" id="ao-mua">
+          <img src="images/ao-mua-bo.png" alt="Áo mưa bộ ký túc xá" width="480" height="360">
+          <h3 class="product-name">Áo mưa bộ ký túc xá</h3>
+          <p class="product-desc">Chống thấm tốt khi đi xe đạp.</p>
+          <p class="product-price">210.000 đồng</p>
+        </article>
+
+        <article class="product-card">
+          <img src="images/ao-mua-canh-doi.png" alt="Áo mưa cánh dơi" width="480" height="360">
+          <h3 class="product-name">Áo mưa cánh dơi</h3>
+          <p class="product-desc">Mặc nhanh, thoáng khí.</p>
+          <p class="product-price">95.000 đồng</p>
+        </article>
+
+        <article class="product-card" id="phu-kien">
+          <img src="images/boc-giay.png" alt="Bọc giày đi mưa" width="480" height="360">
+          <h3 class="product-name">Bọc giày đi mưa</h3>
+          <p class="product-desc">Đế bám, giữ giày thể thao khô ráo.</p>
+          <p class="product-price">35.000 đồng</p>
+        </article>
+
+        <article class="product-card">
+          <img src="images/o-gap-may-xam.png" alt="Tấm trùm ba lô" width="480" height="360">
+          <h3 class="product-name">Tấm trùm ba lô</h3>
+          <p class="product-desc">Che kín sách vở và laptop khi mưa lớn.</p>
+          <p class="product-price">85.000 đồng</p>
+        </article>
+
+        <article class="product-card">
+          <img src="images/o-can-dai-la-chuoi.png" alt="Túi chống nước điện thoại" width="480" height="360">
+          <h3 class="product-name">Túi chống nước điện thoại</h3>
+          <p class="product-desc">Cảm ứng mượt, khóa kín nước.</p>
+          <p class="product-price">59.000 đồng</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="gio-hang">
+      <h2>Mua hàng</h2>
+      <p>Cách đặt hàng: chọn sản phẩm và liên hệ giao tới ký túc xá.</p>
+    </section>
+
+    <section id="lien-he">
+      <h2>Liên hệ</h2>
+      <p>Đặt hàng và hỗ trợ giao tới ký túc xá qua hotline 0987 654 321.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-columns">
+      <section class="footer-col">
+        <h2>Ô Mưa Phùn</h2>
+        <ul>
+          <li><a href="#cua-hang">Sản phẩm</a></li>
+          <li><a href="#gio-hang">Cách đặt hàng</a></li>
+        </ul>
+      </section>
+      <section class="footer-col">
+        <h2>Mua hàng</h2>
+        <ul>
+          <li><a href="#gio-hang">Giỏ hàng (2)</a></li>
+          <li><a href="#lien-he">Đổi trả trong 7 ngày</a></li>
+        </ul>
+      </section>
+      <section class="footer-col">
+        <p class="footer-heading">Địa chỉ</p>
+        <ul>
+          <li>Số 8 ngõ Mưa Bay</li>
+          <li>0987 654 321</li>
+        </ul>
+      </section>
+      <section class="footer-col">
+        <p class="footer-heading">Hỗ trợ</p>
+        <ul>
+          <li><a href="#lien-he">Giao ký túc xá</a></li>
+          <li><a href="#lien-he">Liên hệ</a></li>
+        </ul>
+      </section>
+    </div>
+    <p class="tax-note">Giá đã gồm thuế</p>
+    <p class="copyright">© Ô Mưa Phùn</p>
+  </footer>
+</body>
+</html>
